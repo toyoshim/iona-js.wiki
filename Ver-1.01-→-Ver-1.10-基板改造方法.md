@@ -20,6 +20,6 @@ TXD端子とJAMMA側のサービス用端子を接続します。
 写真ではそれぞれ黄色い丸で囲んでいます。
 
 # 改造例
-Ver 1.01ではなくプロトタイプのVer 1.00基板からの改造ですが参考までに。
+Ver 1.01ではなくプロトタイプのVer 1.00基板からの改造ですが参考までに。TXDのピンの位置が結構違います。
 ![改造例・表](https://raw.githubusercontent.com/wiki/toyoshim/iona-js/imgs/v1_00_110_us.jpg)
 ![改造例・裏](https://raw.githubusercontent.com/wiki/toyoshim/iona-js/imgs/v1_00_110_ds.jpg)
