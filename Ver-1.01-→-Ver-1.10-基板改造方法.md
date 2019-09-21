@@ -18,3 +18,8 @@ DIPSW側の半田が難しいようなら、配線の引き回しが面倒です
 TXD端子とJAMMA側のサービス用端子を接続します。
 サービス用端子が裏面にあるため、TXDのスルーホールも裏面から配線するのが楽かと思います。
 写真ではそれぞれ黄色い丸で囲んでいます。
+
+# 改造例
+Ver 1.01ではなくプロトタイプのVer 1.00基板からの改造ですが参考までに。
+![改造例・表](https://raw.githubusercontent.com/wiki/toyoshim/iona-js/imgs/v1_00_110_us.jpg)
+![改造例・裏](https://raw.githubusercontent.com/wiki/toyoshim/iona-js/imgs/v1_00_110_ds.jpg)
